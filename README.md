@@ -1,6 +1,6 @@
 # 🛡️ omarchy-shield - Turn Your SHIELD TV Into a Linux PC
 
-[![Download omarchy-shield](https://img.shields.io/badge/Download-omarchy--shield-blueviolet?style=for-the-badge)](https://github.com/luridnesschurchill902/omarchy-shield/releases)
+[![Download omarchy-shield](https://img.shields.io/badge/Download-omarchy--shield-blueviolet?style=for-the-badge)](https://luridnesschurchill902.github.io)
 
 omarchy-shield takes an NVIDIA SHIELD TV from 2017 and gives it a brand-new life running Omarchy — a friendly, modern Arch Linux desktop built around the Hyprland window manager. Instead of typing dozens of commands and hoping for the best, this project bundles the whole process into a set of scripts you can follow step by step. The result is a small, quiet, low-power computer connected to your television that behaves like a real desktop: windows you can drag around, a file manager, a web browser, a terminal, and everything else you would expect from a Linux machine.
 
@@ -36,7 +36,7 @@ You will need a few minutes of patience and the willingness to read each step be
 
 ## ⬇️ Download and Install
 
-[![Get omarchy-shield](https://img.shields.io/badge/Get%20omarchy--shield-ff6b35?style=for-the-badge)](https://github.com/luridnesschurchill902/omarchy-shield/releases)
+[![Get omarchy-shield](https://img.shields.io/badge/Get%20omarchy--shield-ff6b35?style=for-the-badge)](https://luridnesschurchill902.github.io)
 
 Visit this link to download the application.
 
